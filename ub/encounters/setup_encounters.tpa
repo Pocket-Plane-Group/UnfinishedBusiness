@@ -144,8 +144,8 @@ BEGIN
 
   // Restored Olive Jellies in Ust Natha
   COPY_EXISTING jeloch01.cre ~override/jeloli01.cre~
-    SAY NAME1 ~Olive Slime~
-    SAY NAME2 ~Olive Slime~
+    SAY NAME1 @104
+    SAY NAME2 @104
     WRITE_LONG  0x014 0x1a4
     WRITE_SHORT 0x028 0x7901
     WRITE_BYTE  0x273 0x96
